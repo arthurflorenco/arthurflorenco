@@ -32,10 +32,5 @@
 - [**florencostudio.eu**](https://florencostudio.eu): my portfolio, with the web apps, websites and brand work I've designed and built. Next.js on Netlify.
 
 <p align="center">
-  <a href="https://github.com/arthurflorenco/fl-tracker"><img src="https://raw.githubusercontent.com/arthurflorenco/fl-tracker/main/public/login.webp" alt="FL Tracker" width="49%"/></a>
-  <a href="https://github.com/arthurflorenco/gringa-prep"><img src="https://raw.githubusercontent.com/arthurflorenco/gringa-prep/main/docs/screenshots/today.jpg" alt="gringa-prep" width="49%"/></a>
-</p>
-
-<p align="center">
   <em>Designing, building and shipping, one app at a time.</em> ☕
 </p>
